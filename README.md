@@ -1,9 +1,9 @@
 # Port Downtime and Freight Data Prediction
 
-This project is designed to predict the downtime of ports and forecast freight data using AI-driven models. The solution leverages TensorFlow with a Django backend to analyze data from global ports, aimed at enhancing port resilience and efficiency. It is built for PSA Code Sprint 2024, in response to the theme of "Resilient Port Operations Globally," to address real-world challenges in global trade by predicting port downtime and freight patterns.
+This project predicts port downtime and forecasts freight data with machine learning models. It pairs TensorFlow models with a Django backend to analyse data from global ports. We built it for PSA Code Sprint 2024 (October 2024), under the theme "Resilient Port Operations Globally", to work on a real problem in global trade: anticipating port downtime and freight patterns.
 
 ## Features
-- **AI Model**: Utilizes TensorFlow to predict port downtime and freight delays based on historical data.
+- **AI model**: TensorFlow models that predict port downtime and freight delays based on historical data.
 - **React Frontend**: Interactive dashboard for visualizing predictions and data insights.
 - **Django Backend**: Manages data processing and communicates with the AI model.
 - **API Integration**: Supports real-time data inputs for dynamic prediction updates.
@@ -15,7 +15,7 @@ PSA aims to create more resilient port operations globally. Given the challenges
 ## Installation and Setup
 
 ### Prerequisites
-Before running the project, ensure the following are installed on your system:
+You need the following installed:
 - **Python 3.9+**
 - **Node.js and npm**
 - **TensorFlow**
@@ -65,7 +65,7 @@ npm start
 ```
 
 ### Running the TensorFlow Model
-Ensure the TensorFlow model is set up in the backend.
+Set up the TensorFlow model in the backend first.
 To run the AI model predictions:
 ```bash
 python manage.py runserver
